@@ -1,6 +1,5 @@
-## Hi there 👋
-
 # Привет, я МИХАИЛ!
+![Uploading death-scythe-gundam-wing.gif…]()
 
 ## ?‍? О себе
 Нубас с нулевым опытом.
