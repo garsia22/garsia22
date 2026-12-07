@@ -1,3 +1,4 @@
+# Привет, я МИХАИЛ!
 <img src="https://media1.tenor.com/m/2dLFoEcxRkgAAAAd/death-scythe-gundam-wing.gif" width="100%"  alt="robot"/>
 
 
@@ -5,7 +6,7 @@
 
 ---
 
-# Привет, я МИХАИЛ!
+
 
 
 
@@ -14,9 +15,12 @@
 <img src="https://media1.tenor.com/m/BispKr3waKgAAAAd/zeta-gundam-kamille-bidan.gif" width="40%"  alt="Kamil"/>
 
 ## Текущие проекты
-– **Учебные проекты** — анализирую как вообще с этим работать.
-– **OVER HEAT** — своя вселенная, разрабатываю концепт игры.
-– **BLENDER Animation** — делаю модели и анимации в блендере.
+# Учебные проекты 
+<img src="https://media1.tenor.com/m/v7Z6_aeZ1ocAAAAC/patrick-star-idk.gif" width="30%"  alt="Kamil"/>
+# Разработка Файтинг игры
+<img src="https://media1.tenor.com/m/NZO4mxewnMwAAAAC/wing-gundam-gundam.gif" width="30%"  alt="Kamil"/>
+
+# BLENDER Animation
 
 ## ? среды в которых работаю:
 - С#
