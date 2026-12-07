@@ -1,5 +1,8 @@
 # Привет, я МИХАИЛ!
-![Uploading death-scythe-gundam-wing.gif…]()
+<p align="center">
+  <img src="![Uploading death-scythe-gundam-wing.gif…]()" width="400" alt="Я люблю Гандма" />
+</p>
+
 
 ## ?‍? О себе
 Нубас с нулевым опытом.
