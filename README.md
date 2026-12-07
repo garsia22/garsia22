@@ -1,16 +1,26 @@
 ## Hi there 👋
 
-<!--
-**garsia22/garsia22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ? Привет, я МИХАИЛ!
 
-Here are some ideas to get you started:
+## ?‍? О себе
+Нубас с нулевым опытом.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ? Текущие проекты
+– **Платформа аналитики данных** — анализирую как вообще с этим работать.
+– **Data Processing Library** — участвую в разработке open-source-библиотеки для эффективной обработки и валидации данных.
+– **Tech Blog** — веду технический блог о бэкенд-разработке и DevOps-практиках.
+
+## ? Технический стек
+- Python, FastAPI, Django
+- PostgreSQL, Redis
+- Docker, Kubernetes
+- CI/CD, GitHub Actions
+- Apache Spark
+- Микросервисная архитектура
+- Data Processing
+- DevOps
+
+## ? Контакты
+- Email: 
+- LinkedIn: 
+- Telegram: @
