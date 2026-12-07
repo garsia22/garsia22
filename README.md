@@ -1,4 +1,4 @@
-<img src="https://media1.tenor.com/m/2dLFoEcxRkgAAAAd/death-scythe-gundam-wing.gif" width="450"  alt="robot"/>
+<img src="https://media1.tenor.com/m/2dLFoEcxRkgAAAAd/death-scythe-gundam-wing.gif" width="100%"  alt="robot"/>
 
 
 
