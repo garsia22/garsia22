@@ -1,3 +1,4 @@
+![Uploading death-scythe-gundam-wing.gif…]()
 <!-- Цветная шапка с неоновым градиентом -->
 <p align="center">
   <img src="https://vercel.app" />
