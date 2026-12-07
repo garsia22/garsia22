@@ -11,8 +11,9 @@
 
 <!-- ТВОЯ ГИФКА (Вставь сюда готовую ссылку вместо текста ССЫЛКА_НА_ГИФКУ) -->
 <p align="center">
-  <img src=(https://tenor.com/ru/view/death-scythe-gundam-wing-operation-30th-gundam-mecha-gif-15695824943519450696) width="450" alt="Deathscythe Gundam" />
+  <img src="https://tenor.com" width="450" alt="Deathscythe Gundam" />
 </p>
+
 
 ---
 
