@@ -4,6 +4,8 @@
   <img src="https://vercel.app" />
 </p>
 
+<img width="498" height="244" alt="image" src="https://github.com/user-attachments/assets/63caa552-eea6-4eb6-8382-1b32cf498a19" />
+
 <!-- Анимированный текст необычным шрифтом (Orbitron) -->
 <p align="center">
   <img src="https://demolab.com" alt="Typing SVG" />
