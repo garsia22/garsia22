@@ -24,21 +24,16 @@
 Нубас с нулевым опытом.
 
 ## ? Текущие проекты
-– **Платформа аналитики данных** — анализирую как вообще с этим работать.
-– **Data Processing Library** — участвую в разработке open-source-библиотеки для эффективной обработки и валидации данных.
-– **Tech Blog** — веду технический блог о бэкенд-разработке и DevOps-практиках.
+– **Учебные проекты** — анализирую как вообще с этим работать.
+– **OVER HEAT** — своя вселенная, разрабатываю концепт игры.
+– **BLENDER Animation** — делаю модели и анимации в блендере.
 
-## ? Технический стек
-- Python, FastAPI, Django
-- PostgreSQL, Redis
-- Docker, Kubernetes
-- CI/CD, GitHub Actions
-- Apache Spark
-- Микросервисная архитектура
-- Data Processing
-- DevOps
+## ? среды в которых работаю:
+- С#
+- Blender
+- Unity
+- Paint?
 
 ## ? Контакты
-- Email: 
-- LinkedIn: 
-- Telegram: @
+- Email: garsia220508@gmail.com
+- Telegram: @NecronchConch
