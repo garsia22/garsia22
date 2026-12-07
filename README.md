@@ -9,9 +9,9 @@
 
 
 
-## О себе
-Нубас с нулевым опытом.
-<img src="https://media1.tenor.com/m/BispKr3waKgAAAAd/zeta-gundam-kamille-bidan.gif" width="80%"  alt="Kamil"/>
+# О себе:
+## Нубас с нулевым опытом!
+<img src="https://media1.tenor.com/m/BispKr3waKgAAAAd/zeta-gundam-kamille-bidan.gif" width="40%"  alt="Kamil"/>
 
 ## Текущие проекты
 – **Учебные проекты** — анализирую как вообще с этим работать.
