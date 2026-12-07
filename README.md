@@ -1,7 +1,22 @@
-# Привет, я МИХАИЛ!
+<!-- Цветная шапка с неоновым градиентом -->
 <p align="center">
-  <img src="![Uploading death-scythe-gundam-wing.gif…]()" width="400" alt="Я люблю Гандма" />
+  <img src="https://vercel.app" />
 </p>
+
+<!-- Анимированный текст необычным шрифтом (Orbitron) -->
+<p align="center">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</p>
+
+<!-- ТВОЯ ГИФКА (Вставь сюда готовую ссылку вместо текста ССЫЛКА_НА_ГИФКУ) -->
+<p align="center">
+  <img src="ССЫЛКА_НА_ГИФКУ" width="450" alt="Deathscythe Gundam" />
+</p>
+
+---
+
+# Привет, я МИХАИЛ!
+
 
 
 ## ?‍? О себе
